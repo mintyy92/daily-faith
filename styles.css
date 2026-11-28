@@ -94,3 +94,43 @@
  .knowledge-symbol{font-size:38px}
 }
 
+
+/* Reminder schedule layout refinement */
+.reminder-panel{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(460px,540px);
+  align-items:center;
+  gap:36px;
+}
+.reminder-copy{max-width:520px;min-width:0}
+.reminder-controls{
+  width:100%;min-width:0;
+  grid-template-columns:minmax(105px,1fr) minmax(180px,1.35fr);
+  gap:14px 12px;
+}
+.verse-count-select{width:100%;min-width:0}
+.schedule-times{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.schedule-time-row{
+  min-width:0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,140px);
+  align-items:center;
+  gap:8px;
+  padding:10px 11px;
+}
+.schedule-time-row label{white-space:nowrap;font-size:10px}
+.schedule-time-row input[type="time"]{
+  width:100%!important;min-width:0;max-width:140px;
+  padding:9px 8px;font-size:15px;
+}
+@media(max-width:1000px){
+  .reminder-panel{grid-template-columns:minmax(0,1fr);gap:22px}
+  .reminder-controls{max-width:620px}
+}
+@media(max-width:560px){
+  .reminder-panel{padding:23px 18px}
+  .reminder-controls{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:12px 10px}
+  .schedule-times{grid-template-columns:minmax(0,1fr)}
+  .schedule-time-row{grid-template-columns:minmax(0,1fr) minmax(0,150px)}
+  .schedule-time-row input[type="time"]{max-width:150px}
+}
