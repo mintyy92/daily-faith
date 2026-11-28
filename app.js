@@ -122,7 +122,15 @@ easy: [
 ["Who received the Ten Commandments?",["Moses","Noah","Isaac","Paul"],0,"Moses received the commandments on Mount Sinai (Exodus 19–20)."],
 ["What was the name of Jesus' mother?",["Martha","Mary","Elizabeth","Anna"],1,"Mary was chosen to be the mother of Jesus (Luke 1:26–31)."],
 ["Who was the first man according to Genesis?",["Abraham","Adam","Noah","Jacob"],1,"Genesis describes Adam as the first man."],
-["Which sea did Moses lead Israel through?",["Dead Sea","Red Sea","Sea of Galilee","Mediterranean"],1,"God made a way for Israel through the Red Sea (Exodus 14)."]
+["Which sea did Moses lead Israel through?",["Dead Sea","Red Sea","Sea of Galilee","Mediterranean"],1,"God made a way for Israel through the Red Sea (Exodus 14)."],
+["What did God create on the first day?", ["Animals", "Light", "The sun", "People"], 1, "God said, “Let there be light,” on the first day (Genesis 1:3–5)."],
+["Who was thrown into a den of lions?", ["Daniel", "Joseph", "Elijah", "Jeremiah"], 0, "Daniel was thrown into the lions' den but God protected him (Daniel 6)."],
+["What food did Jesus use to feed five thousand people?", ["Seven loaves and two fish", "Five loaves and two fish", "Bread and grapes", "Manna"], 1, "Jesus fed the crowd with five loaves and two fish (John 6:1–14)."],
+["Who climbed a sycamore tree to see Jesus?", ["Matthew", "Zacchaeus", "Thomas", "Bartimaeus"], 1, "Zacchaeus climbed a sycamore tree because he wanted to see Jesus (Luke 19:1–10)."],
+["What was the name of the garden where Adam and Eve lived?", ["Gethsemane", "Eden", "Carmel", "Sharon"], 1, "Adam and Eve lived in the Garden of Eden (Genesis 2:8)."],
+["Which disciple denied knowing Jesus three times?", ["John", "Peter", "Andrew", "Philip"], 1, "Peter denied knowing Jesus three times before the rooster crowed (Luke 22:54–62)."],
+["Who was the strongest man in the Bible story of his hair?", ["Samson", "Gideon", "Boaz", "Caleb"], 0, "Samson's strength was connected with his Nazirite vow and uncut hair (Judges 13–16)."],
+["What did God place in the sky as a sign after the flood?", ["A star", "A rainbow", "A dove", "A cloud"], 1, "God set the rainbow in the clouds as a sign of his covenant (Genesis 9:12–17)."]
 ],
 medium: [
 ["Who interpreted Pharaoh's dreams?",["Daniel","Joseph","Moses","Aaron"],1,"Joseph interpreted Pharaoh's dreams and advised him to prepare for famine (Genesis 41)."],
@@ -136,7 +144,15 @@ medium: [
 ["Who replaced Judas among the apostles?",["Barnabas","Matthias","Silas","Stephen"],1,"Matthias was chosen to take Judas' place (Acts 1:21–26)."],
 ["Which king asked God for wisdom?",["Saul","David","Solomon","Josiah"],2,"Solomon asked God for an understanding heart (1 Kings 3:5–12)."],
 ["Who was the tax collector who climbed a tree to see Jesus?",["Matthew","Zacchaeus","Nicodemus","Cornelius"],1,"Zacchaeus climbed a sycamore tree to see Jesus (Luke 19:1–10)."],
-["What was Paul's name before his conversion?",["Simon","Saul","Silas","Stephen"],1,"Paul was known as Saul before his conversion (Acts 9:1–19)."]
+["What was Paul's name before his conversion?",["Simon","Saul","Silas","Stephen"],1,"Paul was known as Saul before his conversion (Acts 9:1–19)."],
+["Who was the mother of Samuel?", ["Hannah", "Ruth", "Naomi", "Abigail"], 0, "Hannah prayed for a son and dedicated Samuel to the Lord (1 Samuel 1)."],
+["Which apostle was a tax collector before following Jesus?", ["Peter", "Matthew", "James", "Andrew"], 1, "Matthew was sitting at the tax office when Jesus called him (Matthew 9:9)."],
+["What was the name of Moses' sister?", ["Miriam", "Deborah", "Zipporah", "Leah"], 0, "Miriam watched over the baby Moses and later led the women in song (Exodus 2:4–8; 15:20)."],
+["Which king was famous for building the first temple in Jerusalem?", ["David", "Solomon", "Saul", "Ahab"], 1, "Solomon built the temple in Jerusalem (1 Kings 6)."],
+["Who was the Roman centurion whose faith Jesus praised?", ["Cornelius", "The centurion in Capernaum", "Julius", "Longinus"], 1, "Jesus praised the centurion's great faith when he asked for his servant to be healed (Matthew 8:5–13)."],
+["Which woman was a seller of purple cloth and became a believer in Philippi?", ["Priscilla", "Lydia", "Phoebe", "Dorcas"], 1, "Lydia, a seller of purple cloth, listened to Paul in Philippi (Acts 16:14–15)."],
+["Who was the prophet taken up into heaven in a whirlwind?", ["Elisha", "Elijah", "Isaiah", "Samuel"], 1, "Elijah was taken up in a whirlwind as Elisha watched (2 Kings 2:11)."],
+["What was the name of the man who helped Jesus carry the cross?", ["Joseph of Arimathea", "Simon of Cyrene", "Nicodemus", "Barabbas"], 1, "Simon of Cyrene was compelled to carry Jesus' cross (Luke 23:26)."]
 ],
 hard: [
 ["Who was the priest when the boy Samuel served at the tabernacle?",["Abiathar","Eli","Zadok","Ahimelech"],1,"Samuel ministered before the Lord under Eli at Shiloh (1 Samuel 1–2)."],
@@ -150,7 +166,15 @@ hard: [
 ["In which city were believers first called Christians?",["Jerusalem","Antioch","Ephesus","Corinth"],1,"The disciples were first called Christians in Antioch (Acts 11:26)."],
 ["Who was the mother of John the Baptist?",["Mary","Martha","Elizabeth","Priscilla"],2,"Elizabeth, wife of Zechariah, gave birth to John (Luke 1:5–25, 57–66)."],
 ["Which prophet's ministry took place during King Josiah's reign?",["Zephaniah","Malachi","Nahum","Haggai"],0,"Zephaniah 1:1 places his ministry during Josiah's reign."],
-["Who was the father of John the Baptist?",["Simeon","Zechariah","Joachim","Cleopas"],1,"Zechariah was a priest and the father of John (Luke 1:5–13)."]
+["Who was the father of John the Baptist?",["Simeon","Zechariah","Joachim","Cleopas"],1,"Zechariah was a priest and the father of John (Luke 1:5–13)."],
+["Which judge made a vow that led to a tragic promise involving his daughter?", ["Gideon", "Jephthah", "Samson", "Ehud"], 1, "Jephthah made a rash vow before going to battle (Judges 11:30–40)."],
+["Who was the father of Methuselah?", ["Noah", "Enoch", "Lamech", "Jared"], 1, "Genesis 5:21 identifies Enoch as Methuselah's father."],
+["Which prophet confronted King David after his sin with Bathsheba?", ["Gad", "Nathan", "Samuel", "Ahijah"], 1, "Nathan confronted David with a parable that exposed his wrongdoing (2 Samuel 12:1–7)."],
+["What was the name of the servant whose ear Peter cut off?", ["Malchus", "Marcus", "Tychicus", "Eutychus"], 0, "John's Gospel names the servant Malchus (John 18:10)."],
+["Which Old Testament book tells of a woman named Naomi and her daughter-in-law Ruth?", ["Judges", "Ruth", "Esther", "Nehemiah"], 1, "The book of Ruth tells the story of Ruth's loyalty to Naomi."],
+["Who was the mother of King Solomon?", ["Abigail", "Bathsheba", "Michal", "Abishag"], 1, "Bathsheba was the mother of Solomon (2 Samuel 12:24; 1 Kings 1:11)."],
+["Which prophet was instructed to go to Nineveh?", ["Amos", "Jonah", "Micah", "Nahum"], 1, "God sent Jonah to preach to the people of Nineveh (Jonah 1:2–3)."],
+["In Paul's letter, which fruit of the Spirit is listed first?", ["Joy", "Peace", "Love", "Patience"], 2, "Galatians 5:22 begins its list of the fruit of the Spirit with love."]
 ]
 };
 let quizLevel = "easy", quizQuestions = [], quizIndex = 0, quizScore = 0, quizAnswered = false;
@@ -168,7 +192,7 @@ function getBest() {
   try { return Number(localStorage.getItem(`dailyFaithQuizBest_${quizLevel}`) || 0); } catch { return 0; }
 }
 function startQuiz() {
-  quizQuestions = shuffle(quizBank[quizLevel]).slice(0,10).map(row => {
+  quizQuestions = shuffle(quizBank[quizLevel]).slice(0,20).map(row => {
     const options = shuffle(row[1].map((label,i)=>({label,correct:i===row[2]})));
     return {q:row[0],options,explanation:row[3],correct:options.findIndex(x=>x.correct)};
   });
@@ -181,12 +205,12 @@ function renderQuestion() {
   const q=quizQuestions[quizIndex]; quizAnswered=false;
   $("quizQuestion").textContent=q.q; $("quizOptions").innerHTML="";
   $("quizFeedback").hidden=true; $("nextQuestion").disabled=true;
-  $("nextQuestion").textContent=quizIndex===9?"See my result →":"Next question →";
+  $("nextQuestion").textContent=quizIndex===19?"See my result →":"Next question →";
   $("quizHint").textContent="Choose the best answer.";
   $("quizScore").textContent=quizScore;
-  $("quizQuestionCount").textContent=`QUESTION ${quizIndex+1} OF 10`;
+  $("quizQuestionCount").textContent=`QUESTION ${quizIndex+1} OF 20`;
   $("quizQuestionNumber").textContent=String(quizIndex+1).padStart(2,"0");
-  $("quizProgressBar").style.width=`${quizIndex*10}%`;
+  $("quizProgressBar").style.width=`${quizIndex*5}%`;
   q.options.forEach((option,i)=>{
     const b=document.createElement("button"); b.type="button"; b.className="quiz-option";
     const letter=document.createElement("span"); letter.className="option-letter"; letter.textContent=String.fromCharCode(65+i);
@@ -205,27 +229,33 @@ function answerQuestion(index) {
   $("quizFeedbackTitle").className=correct?"feedback-correct":"feedback-incorrect";
   $("quizExplanation").textContent=q.explanation;
   $("quizHint").textContent=correct?"+10 points":"The correct answer is highlighted above.";
-  $("nextQuestion").disabled=false; $("quizProgressBar").style.width=`${(quizIndex+1)*10}%`;
+  $("nextQuestion").disabled=false; $("quizProgressBar").style.width=`${(quizIndex+1)*5}%`;
 }
 function finishQuiz() {
   let best=getBest(), newBest=quizScore>best;
-  if(newBest){best=quizScore;try{localStorage.setItem(`dailyFaithQuizBest_${quizLevel}`,String(best));}catch{}}
+  try {
+    localStorage.setItem(`dailyFaithQuizLast_${quizLevel}`, String(quizScore));
+    if(newBest) localStorage.setItem(`dailyFaithQuizBest_${quizLevel}`, String(quizScore));
+  } catch {}
+  if(newBest) best=quizScore;
   $("quizFinalScore").textContent=quizScore;
-  $("quizResultTitle").textContent=quizScore===100?"Perfect score!":quizScore>=70?"Beautiful effort!":quizScore>=40?"Keep growing!":"Every answer is a chance to learn.";
-  $("quizResultMessage").textContent=quizScore===100?"A perfect round. Keep exploring the Word and growing in faith.":quizScore>=70?"You know your Bible well. Keep building on what you know.":"Keep going — learning scripture is a journey, and every round is a fresh start.";
-  $("quizResultBest").textContent=newBest?"New personal best for this level!":`Your best ${quizLevel} score: ${best} / 100`;
+  $("quizResultTitle").textContent=quizScore===200?"Perfect score!":quizScore>=140?"Beautiful effort!":quizScore>=80?"Keep growing!":"Every answer is a chance to learn.";
+  $("quizResultMessage").textContent=quizScore===200?"A perfect round. Keep exploring the Word and growing in faith.":quizScore>=140?"You know your Bible well. Keep building on what you know.":"Keep going — learning scripture is a journey, and every round is a fresh start.";
+  $("quizResultBest").textContent=newBest?"New personal best for this level!":`Your best ${quizLevel} score: ${best} / 200`;
   quizScreen("result");
 }
 document.querySelectorAll(".quiz-level").forEach(button=>button.addEventListener("click",()=>{
   quizLevel=button.dataset.level;
   document.querySelectorAll(".quiz-level").forEach(x=>x.classList.toggle("active",x===button));
+  $("quizStartBest").textContent = getBest();
 }));
+$("quizStartBest").textContent = getBest();
 $("startQuiz").addEventListener("click",startQuiz);
 $("playAgain").addEventListener("click",startQuiz);
-$("changeLevel").addEventListener("click",()=>quizScreen("start"));
+$("changeLevel").addEventListener("click",()=>{ $("quizStartBest").textContent=getBest(); quizScreen("start"); });
 $("nextQuestion").addEventListener("click",()=>{
   if(!quizAnswered)return;
-  if(quizIndex===9)finishQuiz();else{quizIndex++;renderQuestion();}
+  if(quizIndex===19)finishQuiz();else{quizIndex++;renderQuestion();}
 });
 
 /* Load the shared content file. Reminder delivery remains in pwa.js / Firebase. */
